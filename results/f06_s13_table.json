@@ -1,0 +1,439 @@
+{
+  "finding": "f06_pulse_envelope_shift",
+  "s13_table_primary_tag": {
+    "fast_all": {
+      "n_codas": 327,
+      "neg_count": 225,
+      "pos_count": 73,
+      "frac_neg": 0.755,
+      "median_us": -8.33,
+      "mean_us": -8.53,
+      "n_whales_ge5": 11,
+      "whales_majority_neg": 11,
+      "whale_sign_test_p": 0.00098,
+      "whale_mean_frac_neg": 0.7446,
+      "whale_ttest_p": 9.9e-05,
+      "whale_median_drift_mean_us": -9.42,
+      "per_whale": [
+        {
+          "whale": "ATWOOD",
+          "n": 96,
+          "frac_neg": 0.829,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SAM",
+          "n": 49,
+          "frac_neg": 0.591,
+          "median_us": -4.17
+        },
+        {
+          "whale": "FORK",
+          "n": 48,
+          "frac_neg": 0.75,
+          "median_us": -6.25
+        },
+        {
+          "whale": "PINCHY",
+          "n": 34,
+          "frac_neg": 0.758,
+          "median_us": -18.75
+        },
+        {
+          "whale": "SOPH",
+          "n": 25,
+          "frac_neg": 0.833,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SALLY",
+          "n": 22,
+          "frac_neg": 0.636,
+          "median_us": -7.29
+        },
+        {
+          "whale": "FRUIT",
+          "n": 20,
+          "frac_neg": 0.737,
+          "median_us": -11.46
+        },
+        {
+          "whale": "TBB",
+          "n": 14,
+          "frac_neg": 1.0,
+          "median_us": -16.67
+        },
+        {
+          "whale": "JOCASTA",
+          "n": 7,
+          "frac_neg": 0.857,
+          "median_us": -12.5
+        },
+        {
+          "whale": "UNID",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -5.83
+        },
+        {
+          "whale": "LAIUS",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -4.0
+        }
+      ]
+    },
+    "fast_later": {
+      "n_codas": 100,
+      "neg_count": 65,
+      "pos_count": 26,
+      "frac_neg": 0.7143,
+      "median_us": -8.33,
+      "mean_us": -10.39,
+      "n_whales_ge5": 5,
+      "whales_majority_neg": 5,
+      "whale_sign_test_p": 0.0625,
+      "whale_mean_frac_neg": 0.7248,
+      "whale_ttest_p": 0.052924,
+      "whale_median_drift_mean_us": -7.8,
+      "per_whale": [
+        {
+          "whale": "SAM",
+          "n": 49,
+          "frac_neg": 0.591,
+          "median_us": -4.17
+        },
+        {
+          "whale": "SOPH",
+          "n": 25,
+          "frac_neg": 0.833,
+          "median_us": -8.33
+        },
+        {
+          "whale": "TBB",
+          "n": 14,
+          "frac_neg": 1.0,
+          "median_us": -16.67
+        },
+        {
+          "whale": "UNID",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -5.83
+        },
+        {
+          "whale": "LAIUS",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -4.0
+        }
+      ]
+    },
+    "slow_all": {
+      "n_codas": 806,
+      "neg_count": 395,
+      "pos_count": 302,
+      "frac_neg": 0.5667,
+      "median_us": -0.0,
+      "mean_us": -10.13,
+      "n_whales_ge5": 9,
+      "whales_majority_neg": 5,
+      "whale_sign_test_p": 1.0,
+      "whale_mean_frac_neg": 0.5086,
+      "whale_ttest_p": 0.836851,
+      "whale_median_drift_mean_us": 0.46,
+      "per_whale": [
+        {
+          "whale": "ATWOOD",
+          "n": 309,
+          "frac_neg": 0.607,
+          "median_us": 0.0
+        },
+        {
+          "whale": "FORK",
+          "n": 221,
+          "frac_neg": 0.582,
+          "median_us": -4.17
+        },
+        {
+          "whale": "PINCHY",
+          "n": 107,
+          "frac_neg": 0.543,
+          "median_us": -0.0
+        },
+        {
+          "whale": "UNID",
+          "n": 41,
+          "frac_neg": 0.447,
+          "median_us": 8.33
+        },
+        {
+          "whale": "SALLY",
+          "n": 35,
+          "frac_neg": 0.424,
+          "median_us": 12.5
+        },
+        {
+          "whale": "SOPH",
+          "n": 29,
+          "frac_neg": 0.552,
+          "median_us": -4.17
+        },
+        {
+          "whale": "FRUIT",
+          "n": 28,
+          "frac_neg": 0.692,
+          "median_us": -8.33
+        },
+        {
+          "whale": "JOCASTA",
+          "n": 21,
+          "frac_neg": 0.444,
+          "median_us": 0.0
+        },
+        {
+          "whale": "LAIUS",
+          "n": 11,
+          "frac_neg": 0.286,
+          "median_us": 0.0
+        }
+      ]
+    }
+  },
+  "s13_table_all_tags": {
+    "fast_all": {
+      "n_codas": 459,
+      "neg_count": 310,
+      "pos_count": 111,
+      "frac_neg": 0.7363,
+      "median_us": -8.33,
+      "mean_us": -7.04,
+      "n_whales_ge5": 13,
+      "whales_majority_neg": 13,
+      "whale_sign_test_p": 0.00024,
+      "whale_mean_frac_neg": 0.718,
+      "whale_ttest_p": 4e-06,
+      "whale_median_drift_mean_us": -8.9,
+      "per_whale": [
+        {
+          "whale": "ATWOOD",
+          "n": 96,
+          "frac_neg": 0.829,
+          "median_us": -8.33
+        },
+        {
+          "whale": "TBB",
+          "n": 74,
+          "frac_neg": 0.75,
+          "median_us": -13.19
+        },
+        {
+          "whale": "FORK",
+          "n": 70,
+          "frac_neg": 0.662,
+          "median_us": -5.21
+        },
+        {
+          "whale": "SAM",
+          "n": 49,
+          "frac_neg": 0.591,
+          "median_us": -4.17
+        },
+        {
+          "whale": "PINCHY",
+          "n": 34,
+          "frac_neg": 0.758,
+          "median_us": -18.75
+        },
+        {
+          "whale": "JOCASTA",
+          "n": 27,
+          "frac_neg": 0.885,
+          "median_us": -12.5
+        },
+        {
+          "whale": "SOPH",
+          "n": 25,
+          "frac_neg": 0.833,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SALLY",
+          "n": 22,
+          "frac_neg": 0.636,
+          "median_us": -7.29
+        },
+        {
+          "whale": "FRUIT",
+          "n": 20,
+          "frac_neg": 0.737,
+          "median_us": -11.46
+        },
+        {
+          "whale": "TWEAK",
+          "n": 16,
+          "frac_neg": 0.786,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SOURSOP",
+          "n": 12,
+          "frac_neg": 0.667,
+          "median_us": -8.33
+        },
+        {
+          "whale": "UNID",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -5.83
+        },
+        {
+          "whale": "LAIUS",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -4.0
+        }
+      ]
+    },
+    "fast_later": {
+      "n_codas": 163,
+      "neg_count": 106,
+      "pos_count": 42,
+      "frac_neg": 0.7162,
+      "median_us": -8.33,
+      "mean_us": -9.57,
+      "n_whales_ge5": 6,
+      "whales_majority_neg": 6,
+      "whale_sign_test_p": 0.03125,
+      "whale_mean_frac_neg": 0.7073,
+      "whale_ttest_p": 0.012243,
+      "whale_median_drift_mean_us": -6.85,
+      "per_whale": [
+        {
+          "whale": "TBB",
+          "n": 57,
+          "frac_neg": 0.725,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SAM",
+          "n": 49,
+          "frac_neg": 0.591,
+          "median_us": -4.17
+        },
+        {
+          "whale": "SOPH",
+          "n": 25,
+          "frac_neg": 0.833,
+          "median_us": -8.33
+        },
+        {
+          "whale": "JOCASTA",
+          "n": 20,
+          "frac_neg": 0.895,
+          "median_us": -10.42
+        },
+        {
+          "whale": "UNID",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -5.83
+        },
+        {
+          "whale": "LAIUS",
+          "n": 6,
+          "frac_neg": 0.6,
+          "median_us": -4.0
+        }
+      ]
+    },
+    "slow_all": {
+      "n_codas": 942,
+      "neg_count": 448,
+      "pos_count": 376,
+      "frac_neg": 0.5437,
+      "median_us": 0.0,
+      "mean_us": -9.6,
+      "n_whales_ge5": 12,
+      "whales_majority_neg": 6,
+      "whale_sign_test_p": 1.0,
+      "whale_mean_frac_neg": 0.4751,
+      "whale_ttest_p": 0.562435,
+      "whale_median_drift_mean_us": 2.49,
+      "per_whale": [
+        {
+          "whale": "ATWOOD",
+          "n": 309,
+          "frac_neg": 0.607,
+          "median_us": 0.0
+        },
+        {
+          "whale": "FORK",
+          "n": 239,
+          "frac_neg": 0.578,
+          "median_us": -4.17
+        },
+        {
+          "whale": "PINCHY",
+          "n": 107,
+          "frac_neg": 0.543,
+          "median_us": -0.0
+        },
+        {
+          "whale": "TBB",
+          "n": 50,
+          "frac_neg": 0.34,
+          "median_us": 8.33
+        },
+        {
+          "whale": "UNID",
+          "n": 41,
+          "frac_neg": 0.447,
+          "median_us": 8.33
+        },
+        {
+          "whale": "LAIUS",
+          "n": 36,
+          "frac_neg": 0.556,
+          "median_us": 0.0
+        },
+        {
+          "whale": "SALLY",
+          "n": 35,
+          "frac_neg": 0.424,
+          "median_us": 12.5
+        },
+        {
+          "whale": "JOCASTA",
+          "n": 32,
+          "frac_neg": 0.345,
+          "median_us": 4.86
+        },
+        {
+          "whale": "SOPH",
+          "n": 30,
+          "frac_neg": 0.567,
+          "median_us": -6.25
+        },
+        {
+          "whale": "FRUIT",
+          "n": 28,
+          "frac_neg": 0.692,
+          "median_us": -8.33
+        },
+        {
+          "whale": "SOURSOP",
+          "n": 23,
+          "frac_neg": 0.435,
+          "median_us": 8.33
+        },
+        {
+          "whale": "TWEAK",
+          "n": 6,
+          "frac_neg": 0.167,
+          "median_us": 6.25
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "recordings": {
+    "Holdout2": {
+      "file": "2023-12-28--17-08-10--01-16-10.hdf5",
+      "n_logged_emissions": 3,
+      "direct_emission_pulse_ncc_median": 0.625,
+      "direct_emission_pulse_ncc_max": 0.964,
+      "c62_events_total": 105,
+      "c62_events_inside_emissions": 3,
+      "c62_gong_events_inside_emissions": 1,
+      "matched_ncc_median": 0.962,
+      "matched_ncc_max": 0.964,
+      "matched_lag_abs_ms_max": 4.2
+    },
+    "Holdout3": {
+      "file": "2024-01-12--07-45-06--01-33-37.hdf5",
+      "n_logged_emissions": 17,
+      "direct_emission_pulse_ncc_median": 0.831,
+      "direct_emission_pulse_ncc_max": 0.895,
+      "c62_events_total": 38,
+      "c62_events_inside_emissions": 18,
+      "c62_gong_events_inside_emissions": 16,
+      "matched_ncc_median": 0.855,
+      "matched_ncc_max": 0.974,
+      "matched_lag_abs_ms_max": 20.7
+    }
+  },
+  "total_c62_events_inside_emissions": 21,
+  "max_waveform_ncc": 0.974
+}

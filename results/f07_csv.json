@@ -1,0 +1,345 @@
+{
+  "finding": "f07_repertoire_endings_species",
+  "c14_zipf_vs_dim": {
+    "post_cutoff": {
+      "clans": {
+        "EC1": {
+          "n_all": 3247,
+          "n_5p": 2928,
+          "pr_r4": 1.1839,
+          "pc1_r4": 0.9175,
+          "zipf_alpha": 1.6674
+        },
+        "EC2": {
+          "n_all": 560,
+          "n_5p": 508,
+          "pr_r4": 1.1107,
+          "pc1_r4": 0.9482,
+          "zipf_alpha": 1.8113
+        },
+        "FP": {
+          "n_all": 955,
+          "n_5p": 693,
+          "pr_r4": 2.774,
+          "pc1_r4": 0.4898,
+          "zipf_alpha": 0.8997
+        },
+        "PALI": {
+          "n_all": 1139,
+          "n_5p": 691,
+          "pr_r4": 2.3337,
+          "pc1_r4": 0.6012,
+          "zipf_alpha": 0.9497
+        },
+        "PO": {
+          "n_all": 773,
+          "n_5p": 704,
+          "pr_r4": 1.4931,
+          "pc1_r4": 0.8066,
+          "zipf_alpha": 1.4126
+        },
+        "REG": {
+          "n_all": 6128,
+          "n_5p": 5997,
+          "pr_r4": 1.3748,
+          "pc1_r4": 0.8463,
+          "zipf_alpha": 1.4327
+        },
+        "RI": {
+          "n_all": 838,
+          "n_5p": 464,
+          "pr_r4": 2.3125,
+          "pc1_r4": 0.6129,
+          "zipf_alpha": 1.4051
+        },
+        "SH": {
+          "n_all": 1972,
+          "n_5p": 952,
+          "pr_r4": 2.4007,
+          "pc1_r4": 0.5404,
+          "zipf_alpha": 0.6806
+        },
+        "SI": {
+          "n_all": 621,
+          "n_5p": 311,
+          "pr_r4": 1.4828,
+          "pc1_r4": 0.8038,
+          "zipf_alpha": 1.2735
+        }
+      },
+      "s02_only_7_clans": {
+        "r_zipf_pr": -0.729,
+        "p_exact_one_sided": 0.04246
+      },
+      "all_9_clans": {
+        "r_zipf_pr": -0.8422,
+        "p_perm_one_sided": 0.0046
+      }
+    },
+    "all_dates": {
+      "clans": {
+        "EC1": {
+          "n_all": 7311,
+          "n_5p": 6477,
+          "pr_r4": 1.1632,
+          "pc1_r4": 0.9259,
+          "zipf_alpha": 1.4888
+        },
+        "EC2": {
+          "n_all": 948,
+          "n_5p": 887,
+          "pr_r4": 1.1533,
+          "pc1_r4": 0.9297,
+          "zipf_alpha": 1.6919
+        },
+        "FP": {
+          "n_all": 2585,
+          "n_5p": 1654,
+          "pr_r4": 2.5594,
+          "pc1_r4": 0.5493,
+          "zipf_alpha": 0.9342
+        },
+        "PALI": {
+          "n_all": 2116,
+          "n_5p": 1337,
+          "pr_r4": 2.1421,
+          "pc1_r4": 0.6434,
+          "zipf_alpha": 1.0288
+        },
+        "PO": {
+          "n_all": 2067,
+          "n_5p": 1824,
+          "pr_r4": 1.4807,
+          "pc1_r4": 0.8105,
+          "zipf_alpha": 1.3101
+        },
+        "REG": {
+          "n_all": 8255,
+          "n_5p": 8022,
+          "pr_r4": 1.3096,
+          "pc1_r4": 0.8693,
+          "zipf_alpha": 1.3147
+        },
+        "RI": {
+          "n_all": 1773,
+          "n_5p": 995,
+          "pr_r4": 1.7541,
+          "pc1_r4": 0.7321,
+          "zipf_alpha": 0.8156
+        },
+        "SH": {
+          "n_all": 5233,
+          "n_5p": 1732,
+          "pr_r4": 2.2104,
+          "pc1_r4": 0.6034,
+          "zipf_alpha": 0.7199
+        },
+        "SI": {
+          "n_all": 1236,
+          "n_5p": 487,
+          "pr_r4": 1.6161,
+          "pc1_r4": 0.7585,
+          "zipf_alpha": 1.2958
+        }
+      },
+      "s02_only_7_clans": {
+        "r_zipf_pr": -0.7167,
+        "p_exact_one_sided": 0.04127
+      },
+      "all_9_clans": {
+        "r_zipf_pr": -0.8297,
+        "p_perm_one_sided": 0.0036
+      }
+    }
+  },
+  "endings_negative": {
+    "s13_primary_triggered": 71,
+    "s13_next_ci_ok": 62,
+    "s13_short_restarts_lt_1s": 0,
+    "s13_median_next_ci_s": 3.025,
+    "prior_context_tests": {
+      "n_with_prior_le_30s": 69,
+      "prev_gap_vs_rem": {
+        "n": 69,
+        "r": -0.0457,
+        "p_two_sided": 0.7147
+      },
+      "prev_gap_vs_stop_now": {
+        "n": 69,
+        "r": 0.0532,
+        "p_two_sided": 0.6703
+      },
+      "prev_dur_vs_rem": {
+        "n": 69,
+        "r": -0.0721,
+        "p_two_sided": 0.5033
+      },
+      "prev_same_whale_vs_stop_now": {
+        "n": 69,
+        "r": 0.3326,
+        "p_two_sided": 0.0108
+      },
+      "prev_same_whale_vs_stop_now_date_cluster": {
+        "n_dates_total": 9,
+        "n_dates_both_classes": 5,
+        "diff_rate_same_minus_diff": 0.2684,
+        "date_cluster_ci95": [
+          0.1511,
+          0.9524
+        ],
+        "by_date_both_classes": [
+          {
+            "date": "2014-04-16",
+            "n1": 4,
+            "n0": 4,
+            "rate1": 0.25,
+            "rate0": 0.25
+          },
+          {
+            "date": "2015-03-02",
+            "n1": 12,
+            "n0": 24,
+            "rate1": 0.167,
+            "rate0": 0.042
+          },
+          {
+            "date": "2015-03-19",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 0.5
+          },
+          {
+            "date": "2015-03-31",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 0.0
+          },
+          {
+            "date": "2015-04-10",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 0.5
+          }
+        ]
+      },
+      "prev_same_whale_vs_hit_le2": {
+        "n": 69,
+        "r": 0.0838,
+        "p_two_sided": 0.6609
+      },
+      "prev_same_whale_vs_hit_le2_date_cluster": {
+        "n_dates_total": 9,
+        "n_dates_both_classes": 5,
+        "diff_rate_same_minus_diff": 0.052,
+        "date_cluster_ci95": [
+          -0.0464,
+          0.2778
+        ],
+        "by_date_both_classes": [
+          {
+            "date": "2014-04-16",
+            "n1": 4,
+            "n0": 4,
+            "rate1": 1.0,
+            "rate0": 0.75
+          },
+          {
+            "date": "2015-03-02",
+            "n1": 12,
+            "n0": 24,
+            "rate1": 0.917,
+            "rate0": 1.0
+          },
+          {
+            "date": "2015-03-19",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 0.5
+          },
+          {
+            "date": "2015-03-31",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 1.0
+          },
+          {
+            "date": "2015-04-10",
+            "n1": 1,
+            "n0": 2,
+            "rate1": 1.0,
+            "rate0": 0.5
+          }
+        ]
+      }
+    },
+    "deceleration_stop_transfer": {
+      "n_train": 212,
+      "pacific_holdout": {
+        "n": 135,
+        "stop_now_rate": 0.5852,
+        "brier_b0_const": 0.2427,
+        "brier_b1_gt": 0.2319,
+        "brier_b2_full": 0.2458,
+        "gain_b1_minus_b2": -0.0139
+      },
+      "galapagos_s03": {
+        "n": 13,
+        "stop_now_rate": 0.6154,
+        "brier_b0_const": 0.2376,
+        "brier_b1_gt": 0.2589,
+        "brier_b2_full": 0.2654,
+        "gain_b1_minus_b2": -0.0066
+      }
+    },
+    "swd_vs_s13_matched_codas": 2738,
+    "swd_vs_s13_exact_identical_icis": 2723,
+    "swd_vs_s13_exact_fraction": 0.9945
+  },
+  "c11_ibd_audit": {
+    "post_cutoff_all": {
+      "n_dates": 96,
+      "n_seasons": 34,
+      "n_pairs": 783,
+      "pr_logD_L1": 0.3307,
+      "pr_dYr_L1": 0.0109,
+      "season_ci95_L1": [
+        0.0964,
+        0.4744
+      ],
+      "season_p_L1": 0.0015,
+      "pr_logD_JSD": 0.4474,
+      "pr_dYr_JSD": -0.0138,
+      "season_ci95_JSD": [
+        0.205,
+        0.5734
+      ],
+      "season_p_JSD": 0.0005,
+      "seed_pass_rate_20": 1.0
+    },
+    "post_cutoff_wcc_ge_0p2": {
+      "n_dates": 83,
+      "n_seasons": 29,
+      "n_pairs": 571,
+      "pr_logD_L1": 0.2925,
+      "pr_dYr_L1": 0.0487,
+      "season_ci95_L1": [
+        0.0294,
+        0.4607
+      ],
+      "season_p_L1": 0.01299,
+      "pr_logD_JSD": 0.3333,
+      "pr_dYr_JSD": 0.1013,
+      "season_ci95_JSD": [
+        0.1248,
+        0.5342
+      ],
+      "season_p_JSD": 0.002,
+      "seed_pass_rate_20": 0.2
+    }
+  }
+}

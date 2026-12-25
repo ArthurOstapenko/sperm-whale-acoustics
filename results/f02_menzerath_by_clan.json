@@ -1,0 +1,566 @@
+{
+  "finding": "f02_menzerath_by_clan",
+  "ec2_ocean": "Caribbean",
+  "n_clans": 9,
+  "post_cutoff_clans": {
+    "EC1": {
+      "n_codas": 3247,
+      "n_dates": 13,
+      "b_obs": 1.2028,
+      "ci95": [
+        0.8841,
+        1.7201
+      ],
+      "b_within_date": 1.1758,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2208,
+      "const_duration_null_ci95": [
+        1.0984,
+        1.3204
+      ],
+      "category": "near_constant_duration_null",
+      "ocean": "Caribbean"
+    },
+    "EC2": {
+      "n_codas": 560,
+      "n_dates": 3,
+      "b_obs": 0.788,
+      "ci95": [
+        0.4486,
+        0.9884
+      ],
+      "b_within_date": 0.7598,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2117,
+      "const_duration_null_ci95": [
+        1.0945,
+        1.3233
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Caribbean"
+    },
+    "FP": {
+      "n_codas": 955,
+      "n_dates": 14,
+      "b_obs": 0.2573,
+      "ci95": [
+        -0.0876,
+        0.5484
+      ],
+      "b_within_date": 0.324,
+      "p_b_ge_0": 0.93402,
+      "const_duration_null_mean": 1.2568,
+      "const_duration_null_ci95": [
+        1.1488,
+        1.3691
+      ],
+      "category": "near_constant_gap_null",
+      "ocean": "Pacific"
+    },
+    "PALI": {
+      "n_codas": 1139,
+      "n_dates": 8,
+      "b_obs": 0.9559,
+      "ci95": [
+        0.8705,
+        1.0132
+      ],
+      "b_within_date": 0.9468,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2301,
+      "const_duration_null_ci95": [
+        1.1744,
+        1.2876
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "PO": {
+      "n_codas": 773,
+      "n_dates": 8,
+      "b_obs": 0.8069,
+      "ci95": [
+        0.6589,
+        0.9061
+      ],
+      "b_within_date": 0.7573,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.1975,
+      "const_duration_null_ci95": [
+        1.1131,
+        1.2751
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "REG": {
+      "n_codas": 6128,
+      "n_dates": 25,
+      "b_obs": -0.1866,
+      "ci95": [
+        -0.4375,
+        0.1594
+      ],
+      "b_within_date": 0.077,
+      "p_b_ge_0": 0.14471,
+      "const_duration_null_mean": 1.1942,
+      "const_duration_null_ci95": [
+        1.149,
+        1.2396
+      ],
+      "category": "near_constant_gap_null",
+      "ocean": "Pacific"
+    },
+    "RI": {
+      "n_codas": 838,
+      "n_dates": 10,
+      "b_obs": 0.8569,
+      "ci95": [
+        0.7236,
+        1.0412
+      ],
+      "b_within_date": 0.8378,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2546,
+      "const_duration_null_ci95": [
+        1.1862,
+        1.3323
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "SH": {
+      "n_codas": 1972,
+      "n_dates": 28,
+      "b_obs": 0.5714,
+      "ci95": [
+        0.4863,
+        0.6635
+      ],
+      "b_within_date": 0.5775,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2546,
+      "const_duration_null_ci95": [
+        1.2041,
+        1.3054
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "SI": {
+      "n_codas": 621,
+      "n_dates": 8,
+      "b_obs": 0.2407,
+      "ci95": [
+        0.1189,
+        0.3798
+      ],
+      "b_within_date": 0.2499,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2605,
+      "const_duration_null_ci95": [
+        1.1524,
+        1.3636
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    }
+  },
+  "all_dates_clans": {
+    "EC1": {
+      "n_codas": 7311,
+      "n_dates": 91,
+      "b_obs": 1.2843,
+      "ci95": [
+        0.9451,
+        1.6242
+      ],
+      "b_within_date": 1.1299,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2238,
+      "const_duration_null_ci95": [
+        1.1514,
+        1.2933
+      ],
+      "category": "near_constant_duration_null",
+      "ocean": "Caribbean"
+    },
+    "EC2": {
+      "n_codas": 948,
+      "n_dates": 6,
+      "b_obs": 0.7077,
+      "ci95": [
+        0.5181,
+        0.8847
+      ],
+      "b_within_date": 0.7019,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2066,
+      "const_duration_null_ci95": [
+        1.1109,
+        1.3121
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Caribbean"
+    },
+    "FP": {
+      "n_codas": 2585,
+      "n_dates": 27,
+      "b_obs": 0.197,
+      "ci95": [
+        -0.0136,
+        0.3857
+      ],
+      "b_within_date": 0.2778,
+      "p_b_ge_0": 0.96951,
+      "const_duration_null_mean": 1.2721,
+      "const_duration_null_ci95": [
+        1.2014,
+        1.3452
+      ],
+      "category": "near_constant_gap_null",
+      "ocean": "Pacific"
+    },
+    "PALI": {
+      "n_codas": 2116,
+      "n_dates": 15,
+      "b_obs": 1.0568,
+      "ci95": [
+        0.9717,
+        1.155
+      ],
+      "b_within_date": 1.0633,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2225,
+      "const_duration_null_ci95": [
+        1.1875,
+        1.2558
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "PO": {
+      "n_codas": 2067,
+      "n_dates": 16,
+      "b_obs": 0.7815,
+      "ci95": [
+        0.7142,
+        0.8694
+      ],
+      "b_within_date": 0.7307,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.1942,
+      "const_duration_null_ci95": [
+        1.1454,
+        1.246
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "REG": {
+      "n_codas": 8255,
+      "n_dates": 50,
+      "b_obs": -0.2441,
+      "ci95": [
+        -0.4206,
+        0.0418
+      ],
+      "b_within_date": -0.0105,
+      "p_b_ge_0": 0.04924,
+      "const_duration_null_mean": 1.1924,
+      "const_duration_null_ci95": [
+        1.1537,
+        1.2296
+      ],
+      "category": "near_constant_gap_null",
+      "ocean": "Pacific"
+    },
+    "RI": {
+      "n_codas": 1773,
+      "n_dates": 19,
+      "b_obs": 0.7051,
+      "ci95": [
+        0.5438,
+        0.8652
+      ],
+      "b_within_date": 0.669,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2531,
+      "const_duration_null_ci95": [
+        1.1872,
+        1.3207
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "SH": {
+      "n_codas": 5233,
+      "n_dates": 53,
+      "b_obs": 0.4385,
+      "ci95": [
+        0.3334,
+        0.553
+      ],
+      "b_within_date": 0.4363,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2756,
+      "const_duration_null_ci95": [
+        1.2464,
+        1.3078
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    },
+    "SI": {
+      "n_codas": 1236,
+      "n_dates": 16,
+      "b_obs": 0.2087,
+      "ci95": [
+        0.1093,
+        0.3197
+      ],
+      "b_within_date": 0.2457,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2753,
+      "const_duration_null_ci95": [
+        1.2029,
+        1.3488
+      ],
+      "category": "non_trivial_compression",
+      "ocean": "Pacific"
+    }
+  },
+  "non_trivial_clans_post_cutoff": [
+    "EC2",
+    "PALI",
+    "PO",
+    "RI",
+    "SH",
+    "SI"
+  ],
+  "reg_by_region_post_cutoff": {
+    "ALL": {
+      "n_codas": 6128,
+      "n_dates": 25,
+      "b_obs": -0.1866,
+      "ci95": [
+        -0.4358,
+        0.1464
+      ],
+      "b_within_date": 0.077,
+      "p_b_ge_0": 0.14271,
+      "const_duration_null_mean": 1.1941,
+      "const_duration_null_ci95": [
+        1.1516,
+        1.2429
+      ],
+      "category": "near_constant_gap_null"
+    },
+    "WCC_GE_0.2": {
+      "n_codas": 1946,
+      "n_dates": 20,
+      "b_obs": -0.068,
+      "ci95": [
+        -0.2107,
+        0.0875
+      ],
+      "b_within_date": -0.0248,
+      "p_b_ge_0": 0.2127,
+      "const_duration_null_mean": 1.1836,
+      "const_duration_null_ci95": [
+        1.1059,
+        1.2532
+      ],
+      "category": "near_constant_gap_null"
+    },
+    "GAL": {
+      "n_codas": 1654,
+      "n_dates": 16,
+      "b_obs": -0.1212,
+      "ci95": [
+        -0.278,
+        0.0767
+      ],
+      "b_within_date": -0.0595,
+      "p_b_ge_0": 0.12497,
+      "const_duration_null_mean": 1.183,
+      "const_duration_null_ci95": [
+        1.1021,
+        1.2697
+      ],
+      "category": "near_constant_gap_null"
+    },
+    "CHL_N": {
+      "n_codas": 3935,
+      "n_dates": 4,
+      "b_obs": 0.1261,
+      "ci95": [
+        0.0363,
+        0.4884
+      ],
+      "b_within_date": 0.32,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2049,
+      "const_duration_null_ci95": [
+        1.1518,
+        1.2483
+      ],
+      "category": "non_trivial_compression"
+    },
+    "PNG": {
+      "n_codas": 262,
+      "n_dates": 3,
+      "b_obs": 0.2769,
+      "ci95": [
+        0.0689,
+        0.65
+      ],
+      "b_within_date": 0.307,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2105,
+      "const_duration_null_ci95": [
+        0.9657,
+        1.4162
+      ],
+      "category": "non_trivial_compression"
+    },
+    "TON": {
+      "n_codas": 247,
+      "n_dates": 1,
+      "b_obs": 0.0481,
+      "ci95": [
+        0.0481,
+        0.0481
+      ],
+      "b_within_date": 0.0481,
+      "p_b_ge_0": null,
+      "const_duration_null_mean": 1.2057,
+      "const_duration_null_ci95": [
+        1.0404,
+        1.3668
+      ],
+      "category": "non_trivial_compression"
+    }
+  },
+  "reg_by_region_all_dates": {
+    "ALL": {
+      "n_codas": 8255,
+      "n_dates": 50,
+      "b_obs": -0.2441,
+      "ci95": [
+        -0.4245,
+        0.0508
+      ],
+      "b_within_date": -0.0105,
+      "p_b_ge_0": 0.05574,
+      "const_duration_null_mean": 1.1927,
+      "const_duration_null_ci95": [
+        1.152,
+        1.2343
+      ],
+      "category": "near_constant_gap_null"
+    },
+    "WCC_GE_0.2": {
+      "n_codas": 4073,
+      "n_dates": 45,
+      "b_obs": -0.091,
+      "ci95": [
+        -0.1687,
+        -0.0163
+      ],
+      "b_within_date": -0.0664,
+      "p_b_ge_0": 0.00825,
+      "const_duration_null_mean": 1.1869,
+      "const_duration_null_ci95": [
+        1.1355,
+        1.2379
+      ],
+      "category": "other"
+    },
+    "GAL": {
+      "n_codas": 3781,
+      "n_dates": 41,
+      "b_obs": -0.1122,
+      "ci95": [
+        -0.1908,
+        -0.027
+      ],
+      "b_within_date": -0.0809,
+      "p_b_ge_0": 0.00325,
+      "const_duration_null_mean": 1.1854,
+      "const_duration_null_ci95": [
+        1.1349,
+        1.2384
+      ],
+      "category": "other"
+    },
+    "CHL_N": {
+      "n_codas": 3935,
+      "n_dates": 4,
+      "b_obs": 0.1261,
+      "ci95": [
+        0.0363,
+        0.4884
+      ],
+      "b_within_date": 0.32,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2034,
+      "const_duration_null_ci95": [
+        1.1529,
+        1.2538
+      ],
+      "category": "non_trivial_compression"
+    },
+    "PNG": {
+      "n_codas": 262,
+      "n_dates": 3,
+      "b_obs": 0.2769,
+      "ci95": [
+        0.0689,
+        0.65
+      ],
+      "b_within_date": 0.307,
+      "p_b_ge_0": 1.0,
+      "const_duration_null_mean": 1.2066,
+      "const_duration_null_ci95": [
+        0.9673,
+        1.4202
+      ],
+      "category": "non_trivial_compression"
+    },
+    "TON": {
+      "n_codas": 247,
+      "n_dates": 1,
+      "b_obs": 0.0481,
+      "ci95": [
+        0.0481,
+        0.0481
+      ],
+      "b_within_date": 0.0481,
+      "p_b_ge_0": null,
+      "const_duration_null_mean": 1.2124,
+      "const_duration_null_ci95": [
+        1.0609,
+        1.3865
+      ],
+      "category": "non_trivial_compression"
+    }
+  },
+  "reg_dev_gal": {
+    "n_codas": 2127,
+    "n_dates": 25,
+    "b_obs": -0.1061,
+    "ci95": [
+      -0.1713,
+      -0.0398
+    ],
+    "b_within_date": -0.0939,
+    "p_b_ge_0": 0.00175,
+    "const_duration_null_mean": 1.191,
+    "const_duration_null_ci95": [
+      1.1223,
+      1.2583
+    ],
+    "category": "other"
+  }
+}

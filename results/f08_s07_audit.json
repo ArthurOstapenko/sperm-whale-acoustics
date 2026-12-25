@@ -1,0 +1,43 @@
+{
+  "n_clips_total": 1365,
+  "n_matched_in_order": 1313,
+  "n_consecutive_runs": 1259,
+  "pattern_match_by_stratum": {
+    "1ch_44100Hz": {
+      "matched": 286,
+      "total": 348,
+      "pct": 82.2
+    },
+    "2ch_120000Hz": {
+      "matched": 181,
+      "total": 200,
+      "pct": 90.5
+    },
+    "2ch_44100Hz": {
+      "matched": 1,
+      "total": 21,
+      "pct": 4.8
+    },
+    "2ch_48000Hz": {
+      "matched": 22,
+      "total": 650,
+      "pct": 3.4
+    },
+    "2ch_96000Hz": {
+      "matched": 22,
+      "total": 39,
+      "pct": 56.4
+    }
+  },
+  "random_row_control": {
+    "matched": 58,
+    "total": 1253,
+    "pct": 4.6
+  },
+  "h120_usable_clips": 103,
+  "h120_matched_tags": {
+    "sw061b": 85
+  },
+  "h120_median_worst_err_ms": 0.016,
+  "h120_jitter_control_hits": 2
+}

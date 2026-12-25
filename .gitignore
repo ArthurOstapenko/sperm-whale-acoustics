@@ -1,0 +1,13 @@
+data/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.DS_Store
+*.wav
+*.flac
+*.hdf5
+*.xls
+*.xlsx
+*.npz
+.pytest_cache/

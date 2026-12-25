@@ -1,0 +1,34 @@
+{
+  "n_raw_pm_clips": 160,
+  "n_raw_neg_clips": 40,
+  "contaminated_neg_removed": [
+    164,
+    305,
+    1063
+  ],
+  "duplicate_pm_removed_count": 13,
+  "duplicate_pm_removed_sels": [
+    169,
+    239,
+    241,
+    258,
+    342,
+    387,
+    388,
+    389,
+    692,
+    712,
+    1032,
+    1068,
+    1125
+  ],
+  "clean_pm_eligible": 121,
+  "clean_pm_pass": 69,
+  "clean_pm_rate": 0.5702,
+  "clean_neg_eligible": 15,
+  "clean_neg_pass": 3,
+  "clean_neg_rate": 0.2,
+  "fisher_odds_ratio": 5.308,
+  "fisher_p_two_sided": 0.01146,
+  "distinct_pm_encounters_10min_gap": 25
+}

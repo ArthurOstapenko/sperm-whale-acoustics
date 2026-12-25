@@ -1,0 +1,67 @@
+{
+  "note": "Raw-audio cross-check of S13 tag sw061b (2015-03-02). Not an independent corpus.",
+  "n_codas": 71,
+  "n_fast": 34,
+  "fast": {
+    "xc": {
+      "n": 34,
+      "neg": 25,
+      "frac_neg": 0.7353,
+      "median_us": -9.64,
+      "mean_us": -3.47
+    },
+    "wf_0p40ms": {
+      "n": 34,
+      "neg": 12,
+      "frac_neg": 0.3529,
+      "median_us": 1.82,
+      "mean_us": -3.07
+    },
+    "inserted_minus8us_xc_recovery": {
+      "n": 34,
+      "neg": 34,
+      "frac_neg": 1.0,
+      "median_us": -8.0,
+      "mean_us": -7.97
+    },
+    "inserted_minus8us_wf_recovery": {
+      "n": 34,
+      "neg": 33,
+      "frac_neg": 0.9706,
+      "median_us": -7.9,
+      "mean_us": -6.27
+    }
+  },
+  "fast_dev_split": {
+    "xc": {
+      "n": 0,
+      "neg": 0,
+      "frac_neg": null,
+      "median_us": null,
+      "mean_us": null
+    },
+    "wf_0p40ms": {
+      "n": 0,
+      "neg": 0,
+      "frac_neg": null,
+      "median_us": null,
+      "mean_us": null
+    }
+  },
+  "fast_holdout_split": {
+    "xc": {
+      "n": 34,
+      "neg": 25,
+      "frac_neg": 0.7353,
+      "median_us": -9.64,
+      "mean_us": -3.47
+    },
+    "wf_0p40ms": {
+      "n": 34,
+      "neg": 12,
+      "frac_neg": 0.3529,
+      "median_us": 1.82,
+      "mean_us": -3.07
+    }
+  }
+}

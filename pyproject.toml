@@ -1,0 +1,25 @@
+[project]
+name = "sperm-whale-coda-findings"
+version = "0.1.0"
+description = "Independently re-verified findings and dataset quality audits for public sperm whale coda recordings."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+audio = [
+    "soundfile>=0.12",
+    "xlrd>=2.0",
+    "h5py>=3.10",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
