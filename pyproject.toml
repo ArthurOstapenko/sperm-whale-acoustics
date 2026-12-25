@@ -1,5 +1,5 @@
 [project]
-name = "sperm-whale-coda-findings"
+name = "sperm-whale-acoustics"
 version = "0.1.0"
 description = "Independently re-verified findings and dataset quality audits for public sperm whale coda recordings."
 readme = "README.md"
